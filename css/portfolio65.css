@@ -899,8 +899,16 @@ main > section > .container {
   transition: opacity 0.3s;
 }
 
-.project-card:hover .project-overlay {
+.project-card:hover .project-overlay,
+.project-card:focus-within .project-overlay {
   opacity: 1;
+}
+
+@media (hover: none) {
+  .project-overlay {
+    opacity: 1;
+    background-color: color-mix(in srgb, black 45%, transparent);
+  }
 }
 
 .project-content {
@@ -1654,4 +1662,189 @@ html.dark .color-toggle[aria-pressed="true"] {
   background: #243d52;
   color: #8cc8ff;
   box-shadow: inset 0 0 0 1px #65cdb0;
+}
+
+/* Professional profile and financial services */
+main > section {
+  scroll-margin-top: 5rem;
+}
+
+.desktop-nav {
+  gap: clamp(0.75rem, 2vw, 2rem);
+}
+
+.hero-section .container {
+  width: 100%;
+}
+
+.hero-section .name {
+  font-size: clamp(2.35rem, 4.4vw, 4.15rem);
+  font-weight: 650;
+  letter-spacing: -0.045em;
+  max-width: 15ch;
+  text-wrap: balance;
+}
+
+.hero-section .title {
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  color: var(--foreground);
+}
+
+.hero-content {
+  gap: 1.5rem;
+}
+
+.hero-stack {
+  max-width: 42rem;
+  color: var(--foreground);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.hero-content .social-btn {
+  gap: 0.4rem;
+  min-width: 2.5rem;
+  width: auto;
+  padding-inline: 0.55rem;
+  text-decoration: none;
+}
+
+@media (min-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-section {
+    padding-block: 6rem 3rem;
+  }
+
+  .code-background {
+    opacity: 0.08;
+  }
+
+  .hero-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-buttons .btn {
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+.banking-section {
+  padding: clamp(2rem, 5vw, 5rem) 0;
+}
+
+.banking-panel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: clamp(1.25rem, 4vw, 3rem);
+  box-shadow: 0 16px 40px -30px color-mix(in srgb, var(--foreground) 55%, transparent);
+}
+
+.banking-panel .section-header {
+  text-align: left;
+  margin-bottom: 2rem;
+}
+
+.banking-panel .section-header p {
+  margin-inline: 0;
+}
+
+.banking-panel .banking-byline {
+  color: var(--foreground);
+  font-weight: 650;
+  margin-bottom: 0.5rem;
+}
+
+.banking-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+}
+
+.banking-card {
+  border: 1px solid var(--border);
+  border-block-start: 3px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  background: var(--background);
+}
+
+.banking-card p,
+.banking-details dd,
+.about-copy p {
+  color: var(--muted-foreground);
+}
+
+.banking-card p,
+.about-copy p + p {
+  margin-top: 0.75rem;
+}
+
+.banking-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 1rem 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.banking-details dt {
+  font-weight: 650;
+}
+
+.banking-details dd {
+  margin-top: 0.25rem;
+}
+
+.about-copy {
+  max-width: 65ch;
+  margin-inline: auto;
+}
+
+.skills-categories {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: 1rem;
+  margin-bottom: 0;
+}
+
+.skills-categories .skill-card {
+  padding: 1.5rem;
+}
+
+.skills-categories h3 {
+  margin-bottom: 0.75rem;
+}
+
+.project-java-header {
+  display: grid;
+  place-items: center;
+  min-height: 12rem;
+  background: var(--secondary);
+  color: var(--secondary-foreground);
+  font-size: 1.35rem;
+  font-weight: 650;
+}
+
+.role-activities {
+  display: grid;
+  gap: 0.5rem;
+  padding-inline-start: 1.25rem;
+  color: var(--muted-foreground);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .scroll-indicator,
+  .wave-emoji {
+    animation: none;
+  }
 }

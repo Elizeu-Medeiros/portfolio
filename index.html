@@ -3,15 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      Elizeu Medeiros | Senior Full Stack Developer | Java | Spring Boot |
-      Quarkus | PHP | Laravel | Angular | REST APIs | Docker | Kubernetes
-    </title>
+    <title>Elizeu Medeiros | Desenvolvedor Sênior Java + Angular | Setor Financeiro</title>
     <meta
       name="description"
-      content="Portfólio de Elizeu Medeiros, desenvolvedor full stack sênior com experiência em Java, Quarkus, Angular, PHP, cloud e projetos no Banco do Brasil."
+      content="Desenvolvedor Sênior de aplicações com mais de 14 anos de experiência em desenvolvimento de software. Java, Spring Boot, Quarkus, Angular, APIs REST e experiência em projetos do setor financeiro e Banco do Brasil."
     />
-    <link rel="stylesheet" href="css/portfolio65.css?v=19" />
+    <link rel="stylesheet" href="css/portfolio65.css?v=20" />
   </head>
   <body>
     <!-- Header -->
@@ -29,11 +26,14 @@
 
           <!-- Desktop Navigation -->
           <nav class="desktop-nav" aria-label="Navegação principal">
+            <button type="button" onclick="scrollToSection('banking')">
+              Setor financeiro
+            </button>
             <button type="button" onclick="scrollToSection('about')">
               Sobre
             </button>
             <button type="button" onclick="scrollToSection('skills')">
-              Skills
+              Competências
             </button>
             <button type="button" onclick="scrollToSection('projects')">
               Projetos
@@ -73,7 +73,7 @@
               type="button"
               class="theme-toggle"
               onclick="toggleDarkMode()"
-              aria-label="Toggle dark mode"
+              aria-label="Alternar tema claro ou escuro"
             >
               <svg class="sun-icon" fill="currentColor" viewBox="0 0 24 24">
                 <circle cx="12" cy="12" r="5" />
@@ -97,14 +97,16 @@
               type="button"
               class="mobile-menu-toggle"
               onclick="toggleMobileMenu()"
-              aria-label="Toggle mobile menu"
+              aria-label="Abrir ou fechar menu"
+              aria-controls="mobile-navigation"
+              aria-expanded="false"
             >
-              <svg class="menu-icon" fill="currentColor" viewBox="0 0 24 24">
+              <svg class="menu-icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <line x1="3" y1="6" x2="21" y2="6"></line>
                 <line x1="3" y1="12" x2="21" y2="12"></line>
                 <line x1="3" y1="18" x2="21" y2="18"></line>
               </svg>
-              <svg class="close-icon" fill="currentColor" viewBox="0 0 24 24">
+              <svg class="close-icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <line x1="18" y1="6" x2="6" y2="18"></line>
                 <line x1="6" y1="6" x2="18" y2="18"></line>
               </svg>
@@ -113,13 +115,16 @@
         </div>
 
         <!-- Mobile Navigation -->
-        <div class="mobile-nav">
-          <nav class="mobile-nav-content" aria-label="Navegação mobile">
+        <div class="mobile-nav" id="mobile-navigation">
+          <nav class="mobile-nav-content" aria-label="Navegação para dispositivos móveis">
+            <button type="button" onclick="scrollToSection('banking')">
+              Setor financeiro
+            </button>
             <button type="button" onclick="scrollToSection('about')">
               Sobre
             </button>
             <button type="button" onclick="scrollToSection('skills')">
-              Skills
+              Competências
             </button>
             <button type="button" onclick="scrollToSection('projects')">
               Projetos
@@ -232,33 +237,21 @@ public interface ProjectRepository
           <div class="hero-grid">
             <div class="hero-content">
               <div class="hero-intro">
-                <p class="greeting">Olá, eu sou</p>
-                <h1 class="name">Elizeu Medeiros</h1>
-                <h2 class="title">Desenvolvedor Full Stack Sênior</h2>
-                <p class="description">
-                  Senior Software Engineer com mais de 15 anos em sistemas
-                  corporativos, incluindo atuação em projetos do
-                  <strong>Banco do Brasil</strong> em ambiente financeiro de
-                  missão crítica. Especialista em Java, Quarkus, Angular, PHP,
-                  APIs, cloud, DevOps e arquitetura de software.
+                <p class="greeting">Elizeu Medeiros</p>
+                <h1 class="name">Desenvolvedor Sênior Java + Angular</h1>
+                <p class="title">
+                  Engenheiro de software com mais de 14 anos de experiência e atuação recente em sistemas corporativos do setor financeiro.
                 </p>
+                <p class="description">
+                  Experiência em projetos do <strong>Banco do Brasil</strong> utilizando Java 17, Quarkus, Angular, TypeScript e APIs REST, além de Spring Boot, Docker, Kubernetes e CI/CD.
+                </p>
+                <p class="hero-stack">Java 17 • Spring Boot • Quarkus • Angular • APIs REST • Setor financeiro • Docker • Kubernetes</p>
               </div>
 
               <div class="hero-buttons">
-                <button
-                  type="button"
-                  class="btn btn-primary"
-                  onclick="scrollToSection('projects')"
-                >
-                  Ver projetos
-                </button>
-                <button
-                  type="button"
-                  class="btn btn-outline"
-                  onclick="scrollToSection('contact')"
-                >
-                  Falar comigo
-                </button>
+                <a href="#experience" class="btn btn-primary">Ver experiência</a>
+                <a href="#projects" class="btn btn-outline">Ver projetos</a>
+                <a href="#contact" class="btn btn-outline">Entrar em contato</a>
                 <a
                   class="btn btn-cv"
                   href="file/Curriculo_Elizeu_Medeiros.pdf"
@@ -292,6 +285,7 @@ public interface ProjectRepository
                       d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
                     />
                   </svg>
+                  GitHub
                 </a>
                 <a
                   href="https://www.linkedin.com/in/elizeu-medeiros-b2a0b348"
@@ -305,10 +299,11 @@ public interface ProjectRepository
                       d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
                     />
                   </svg>
+                  LinkedIn
                 </a>
                 <a
                   href="mailto:elizeumedeiros@gmail.com"
-                  aria-label="Email"
+                  aria-label="E-mail"
                   class="social-btn"
                 >
                   <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
@@ -325,12 +320,14 @@ public interface ProjectRepository
               <div class="image-container">
                 <div class="profile-image">
                   <img
-                    src="images/fotos/bracos-cruzados.png"
-                    alt="Elizeu Medeiros - Desenvolvedor Full Stack Sênior"
+                    src="images/fotos/bracos-cruzados.webp"
+                    alt="Retrato de Elizeu Medeiros"
+                    width="896"
+                    height="896"
                     class="profile-img"
                   />
                 </div>
-                <div class="wave-emoji">
+                <div class="wave-emoji" aria-hidden="true">
                   <span>👋</span>
                 </div>
               </div>
@@ -341,8 +338,8 @@ public interface ProjectRepository
             <button
               type="button"
               class="scroll-btn"
-              onclick="scrollToSection('about')"
-              aria-label="Scroll to about section"
+              onclick="scrollToSection('banking')"
+              aria-label="Ver experiência no Banco do Brasil"
             >
               <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
                 <line x1="12" y1="5" x2="12" y2="19"></line>
@@ -353,286 +350,113 @@ public interface ProjectRepository
         </div>
       </section>
 
-      <!-- About Section -->
-      <section id="about" class="about-section">
+      <section id="banking" class="banking-section" aria-labelledby="banking-title">
         <div class="container">
-          <div class="section-header">
-            <h2>Sobre mim</h2>
-            <p>
-              Conheça minha trajetória, experiências em sistemas corporativos e
-              atuação em arquitetura de software.
-            </p>
-          </div>
-
-          <div class="about-grid">
-            <div class="about-content">
-              <div class="about-story">
-                <h3>Minha trajetória</h3>
-                <div class="story-text">
-                  <p>
-                    Sou Senior Software Engineer e Desenvolvedor Full Stack com
-                    mais de 15 anos de experiência em desenvolvimento,
-                    integração e sustentação de sistemas corporativos.
-                  </p>
-                  <p>
-                    Tenho atuação em ambientes financeiros de missão crítica,
-                    incluindo projetos no Banco do Brasil, com Java, Quarkus,
-                    Angular, PHP/Laravel, APIs REST, bancos relacionais, Redis,
-                    Docker e Kubernetes.
-                  </p>
-                  <p>
-                    Minha atuação combina decisões de arquitetura,
-                    troubleshooting, performance, escalabilidade, segurança,
-                    qualidade de software e entrega contínua em times ágeis.
-                  </p>
-                </div>
-              </div>
-
-              <div class="interests-section">
-                <h3>Interesses &amp; especialidades</h3>
-                <div class="interests-tags">
-                  <span class="tag">Arquitetura de Software</span>
-                  <span class="tag">Cloud Computing</span>
-                  <span class="tag">APIs REST</span>
-                  <span class="tag">DevOps</span>
-                  <span class="tag">Java</span>
-                  <span class="tag">Angular</span>
-                  <span class="tag">PHP/Laravel</span>
-                  <span class="tag">Observabilidade</span>
-                </div>
-              </div>
+          <div class="banking-panel">
+            <div class="section-header">
+              <p class="banking-byline">Coopersystem — Projeto Banco do Brasil</p>
+              <h2 id="banking-title">Experiência em destaque — Banco do Brasil</h2>
+              <p>Atuação pela Coopersystem em soluções corporativas de meios de pagamento, adquirência e gestão de limites com Java 17, Quarkus, Angular, TypeScript e APIs REST.</p>
             </div>
-
-            <div class="stats-grid">
-              <div class="stat-card">
-                <svg class="stat-icon" fill="currentColor" viewBox="0 0 24 24">
-                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
-                  <line x1="16" y1="2" x2="16" y2="6" />
-                  <line x1="8" y1="2" x2="8" y2="6" />
-                  <line x1="3" y1="10" x2="21" y2="10" />
-                </svg>
-                <p class="stat-value">15+</p>
-                <p class="stat-label">Anos de experiência</p>
-              </div>
-              <div class="stat-card">
-                <svg class="stat-icon" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M6 9l6 6 6-6" />
-                </svg>
-                <p class="stat-value">10+</p>
-                <p class="stat-label">Projetos completos</p>
-              </div>
-              <div class="stat-card">
-                <svg class="stat-icon" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
-                  <circle cx="9" cy="7" r="4" />
-                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
-                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-                </svg>
-                <p class="stat-value">BB</p>
-                <p class="stat-label">Experiência no Banco do Brasil</p>
-              </div>
-              <div class="stat-card">
-                <svg class="stat-icon" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                  <circle cx="12" cy="10" r="3" />
-                </svg>
-                <p class="stat-value">RJ</p>
-                <p class="stat-label">Araruama, Rio de Janeiro</p>
-              </div>
+            <div class="banking-grid">
+              <article class="banking-card">
+                <h3>Gestão de Limites</h3>
+                <p>Participei do desenvolvimento de uma solução de gestão de limites de cartões empresariais, com regras por empresa, centro e portador e diferentes modalidades de utilização.</p>
+                <p>O trabalho do squad e da equipe de UX recebeu feedback interno positivo pela arquitetura e facilidade de uso. Contribuí com análise funcional, discussões técnicas, sugestões de implementação e código e integração das regras de negócio à solução.</p>
+              </article>
+              <article class="banking-card">
+                <h3>Adquirência Cielo</h3>
+                <p>Durante uma atuação temporária no squad, contribuí para acelerar entregas que estavam atrasadas. Analisei demandas, desenvolvi funcionalidades, investiguei problemas e ajudei a resolver impedimentos técnicos.</p>
+              </article>
+              <article class="banking-card">
+                <h3>Visa — PF, PJ e GOV</h3>
+                <p>Minha atuação mais prolongada abrangeu iniciativas Visa para Pessoa Física, Pessoa Jurídica e Governo. Desenvolvi e evoluí funcionalidades e regras de negócio, integrei interfaces e serviços via APIs e atuei na análise de demandas, na investigação de problemas, nas correções e no apoio às entregas.</p>
+              </article>
             </div>
+            <dl class="banking-details">
+              <div>
+                <dt>Squads e domínios</dt>
+                <dd>Gestão de Limites • Adquirência Cielo • Visa PF • Visa PJ • Visa GOV</dd>
+              </div>
+              <div>
+                <dt>Tecnologias</dt>
+                <dd>Java 17 • Quarkus • Angular • TypeScript • RxJS • APIs REST • SQL • Git • Jenkins • Docker • Kubernetes • CI/CD</dd>
+              </div>
+            </dl>
           </div>
         </div>
       </section>
 
-      <!-- Skills Section -->
-      <section id="skills" class="skills-section">
+      <section id="about" class="about-section" aria-labelledby="about-title">
         <div class="container">
           <div class="section-header">
-            <h2>Competências técnicas</h2>
-            <p>
-              Tecnologias e ferramentas que uso para desenvolver, integrar e
-              operar sistemas corporativos.
-            </p>
+            <h2 id="about-title">Sobre mim</h2>
           </div>
-
-          <div class="skills-grid">
-            <div class="skill-category">
-              <div class="skill-card">
-                <h3>Frontend</h3>
-                <div class="skills-list">
-                  <div class="skill-item">
-                    <div class="skill-header">
-                      <span>Angular</span>
-                      <span>95%</span>
-                    </div>
-                    <div class="progress-bar">
-                      <div class="progress-fill" style="width: 95%"></div>
-                    </div>
-                  </div>
-                  <div class="skill-item">
-                    <div class="skill-header">
-                      <span>TypeScript</span>
-                      <span>90%</span>
-                    </div>
-                    <div class="progress-bar">
-                      <div class="progress-fill" style="width: 90%"></div>
-                    </div>
-                  </div>
-                  <div class="skill-item">
-                    <div class="skill-header">
-                      <span>JavaScript/jQuery</span>
-                      <span>88%</span>
-                    </div>
-                    <div class="progress-bar">
-                      <div class="progress-fill" style="width: 88%"></div>
-                    </div>
-                  </div>
-                  <div class="skill-item">
-                    <div class="skill-header">
-                      <span>Ionic</span>
-                      <span>75%</span>
-                    </div>
-                    <div class="progress-bar">
-                      <div class="progress-fill" style="width: 75%"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="skill-category">
-              <div class="skill-card">
-                <h3>Backend &amp; dados</h3>
-                <div class="skills-list">
-                  <div class="skill-item">
-                    <div class="skill-header">
-                      <span>Java / Quarkus / Spring Boot</span>
-                      <span>92%</span>
-                    </div>
-                    <div class="progress-bar">
-                      <div class="progress-fill" style="width: 92%"></div>
-                    </div>
-                  </div>
-                  <div class="skill-item">
-                    <div class="skill-header">
-                      <span>PHP / Laravel / CodeIgniter / Yii2</span>
-                      <span>100%</span>
-                    </div>
-                    <div class="progress-bar">
-                      <div class="progress-fill" style="width: 100%"></div>
-                    </div>
-                  </div>
-                  <div class="skill-item">
-                    <div class="skill-header">
-                      <span>MySQL / MariaDB</span>
-                      <span>95%</span>
-                    </div>
-                    <div class="progress-bar">
-                      <div class="progress-fill" style="width: 95%"></div>
-                    </div>
-                  </div>
-                  <div class="skill-item">
-                    <div class="skill-header">
-                      <span>Redis</span>
-                      <span>82%</span>
-                    </div>
-                    <div class="progress-bar">
-                      <div class="progress-fill" style="width: 82%"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="skill-category">
-              <div class="skill-card">
-                <h3>DevOps &amp; Cloud</h3>
-                <div class="skills-list">
-                  <div class="skill-item">
-                    <div class="skill-header">
-                      <span>AWS / Google Cloud / Azure / Oracle Cloud</span>
-                      <span>86%</span>
-                    </div>
-                    <div class="progress-bar">
-                      <div class="progress-fill" style="width: 86%"></div>
-                    </div>
-                  </div>
-                  <div class="skill-item">
-                    <div class="skill-header">
-                      <span>Docker</span>
-                      <span>84%</span>
-                    </div>
-                    <div class="progress-bar">
-                      <div class="progress-fill" style="width: 84%"></div>
-                    </div>
-                  </div>
-                  <div class="skill-item">
-                    <div class="skill-header">
-                      <span>CI/CD</span>
-                      <span>90%</span>
-                    </div>
-                    <div class="progress-bar">
-                      <div class="progress-fill" style="width: 90%"></div>
-                    </div>
-                  </div>
-                  <div class="skill-item">
-                    <div class="skill-header">
-                      <span>Kubernetes</span>
-                      <span>70%</span>
-                    </div>
-                    <div class="progress-bar">
-                      <div class="progress-fill" style="width: 70%"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div class="about-copy">
+            <p>Sou Desenvolvedor Sênior de Interfaces e Serviços com mais de 14 anos de experiência e atuação recente em sistemas corporativos do setor financeiro. Pela Coopersystem, desenvolvi e evoluí aplicações com regras de negócio complexas em projetos do Banco do Brasil, usando Java 17, Quarkus, Angular, TypeScript e APIs REST.</p>
+            <p>Minha atuação combina desenvolvimento de serviços e interfaces, integração de sistemas, análise de requisitos, investigação de problemas e participação em decisões técnicas. Meu foco é Java + Angular para bancos, fintechs, meios de pagamento e sistemas financeiros.</p>
+            <p>Também tenho sólida experiência em PHP e Laravel e conhecimentos em arquitetura de software, computação em nuvem, contêineres e CI/CD.</p>
           </div>
+        </div>
+      </section>
 
-          <div class="tools-section">
-            <h3>Ferramentas &amp; tecnologias</h3>
-            <div class="tools-tags">
-              <span class="tool-tag">VS Code</span>
-              <span class="tool-tag">Git</span>
-              <span class="tool-tag">Jenkins</span>
-              <span class="tool-tag">Docker</span>
-              <span class="tool-tag">Kubernetes</span>
-              <span class="tool-tag">AWS</span>
-              <span class="tool-tag">Google Cloud</span>
-              <span class="tool-tag">Grafana</span>
-              <span class="tool-tag">Spring Boot</span>
-              <span class="tool-tag">JAX-RS</span>
-              <span class="tool-tag">CodeIgniter 3/4</span>
-              <span class="tool-tag">Yii 2</span>
-              <span class="tool-tag">Angular Material</span>
-              <span class="tool-tag">HTML5</span>
-              <span class="tool-tag">CSS3</span>
-              <span class="tool-tag">Bootstrap</span>
-              <span class="tool-tag">SOAP</span>
-              <span class="tool-tag">REST APIs</span>
-              <span class="tool-tag">JSON</span>
-              <span class="tool-tag">XML</span>
-              <span class="tool-tag">SQL</span>
-              <span class="tool-tag">MariaDB</span>
-              <span class="tool-tag">PostgreSQL</span>
-              <span class="tool-tag">MongoDB</span>
-              <span class="tool-tag">Bamboo</span>
-              <span class="tool-tag">Git Flow</span>
-              <span class="tool-tag">Linux</span>
-              <span class="tool-tag">DigitalOcean</span>
-              <span class="tool-tag">Microsoft Azure</span>
-              <span class="tool-tag">JUnit</span>
-              <span class="tool-tag">Mockito</span>
-              <span class="tool-tag">Sonar</span>
-              <span class="tool-tag">Swagger</span>
-              <span class="tool-tag">Microservices</span>
-              <span class="tool-tag">Apache Kafka</span>
-              <span class="tool-tag">Event-Driven Architecture</span>
-              <span class="tool-tag">Scrum</span>
-              <span class="tool-tag">Kanban</span>
-              <span class="tool-tag">XP</span>
-              <span class="tool-tag">C# / .NET (em evolução)</span>
-            </div>
+      <section id="skills" class="skills-section" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-header">
+            <h2 id="skills-title">Competências técnicas</h2>
+          </div>
+          <div class="skills-grid skills-categories">
+            <article class="skill-card">
+              <h3>Principal</h3>
+              <div class="project-tags">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Spring Boot</span>
+                <span class="tech-tag">Quarkus</span>
+                <span class="tech-tag">Angular</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">RxJS</span>
+                <span class="tech-tag">APIs REST</span>
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">Kubernetes</span>
+                <span class="tech-tag">Jenkins</span>
+                <span class="tech-tag">Git</span>
+                <span class="tech-tag">CI/CD</span>
+              </div>
+            </article>
+            <article class="skill-card">
+              <h3>Serviços e arquitetura</h3>
+              <div class="project-tags">
+                <span class="tech-tag">Microsserviços</span>
+                <span class="tech-tag">Arquitetura de software</span>
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">Redis</span>
+                <span class="tech-tag">Kafka</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">MariaDB</span>
+                <span class="tech-tag">PHP</span>
+                <span class="tech-tag">Laravel</span>
+              </div>
+            </article>
+            <article class="skill-card">
+              <h3>DevOps e infraestrutura</h3>
+              <div class="project-tags">
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">Kubernetes</span>
+                <span class="tech-tag">Jenkins</span>
+                <span class="tech-tag">Git</span>
+                <span class="tech-tag">CI/CD</span>
+                <span class="tech-tag">Linux</span>
+              </div>
+            </article>
+            <article class="skill-card">
+              <h3>Computação em nuvem</h3>
+              <div class="project-tags">
+                <span class="tech-tag">AWS</span>
+                <span class="tech-tag">Google Cloud</span>
+                <span class="tech-tag">Azure (estudo)</span>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -643,81 +467,36 @@ public interface ProjectRepository
           <div class="section-header">
             <h2>Projetos em destaque</h2>
             <p>
-              Produtos autorais e soluções full stack construídas para web,
-              mobile e cloud.
+              Projetos próprios com interfaces e serviços para a web, dispositivos móveis e ambientes em nuvem.
             </p>
           </div>
 
           <div class="projects-grid">
-            <div class="project-card">
-              <div class="project-image">
-                <img
-                  src="https://images.unsplash.com/photo-1658297063569-162817482fb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxlY29tbWVyY2UlMjB3ZWJzaXRlfGVufDF8fHx8MTc1NTQ3ODMxNHww&ixlib=rb-4.1.0&q=80&w=1080"
-                  alt="Member of Kingdom"
-                  class="project-img"
-                />
-                <div class="project-overlay">
-                  <a
-                    href="https://memberkingdom.duckdns.org"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn btn-sm btn-primary"
-                  >
-                    <svg
-                      class="icon-sm"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
-                      />
-                      <polyline points="15,3 21,3 21,9" />
-                      <line x1="10" y1="14" x2="21" y2="3" />
-                    </svg>
-                    Live Demo
-                  </a>
-                  <a
-                    href="https://github.com/Elizeu-Medeiros/member-kingdom"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn btn-sm btn-outline"
-                  >
-                    <svg
-                      class="icon-sm"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
-                      />
-                    </svg>
-                    Code
-                  </a>
-                </div>
-              </div>
+            <article class="project-card project-java">
+              <div class="project-java-header">Java / Spring Boot</div>
               <div class="project-content">
-                <h3>Member of Kingdom</h3>
-                <p>
-                  Plataforma web e mobile com backend Laravel, APIs REST e
-                  aplicativo Ionic/Angular/TypeScript, com integrações de
-                  pagamentos e cloud.
-                </p>
+                <h3>API do Member Kingdom</h3>
+                <p>API para a migração gradual dos serviços do Member Kingdom de Laravel para Java e Spring Boot, com MariaDB compartilhado entre as duas aplicações e autenticação OpenID Connect.</p>
                 <div class="project-tags">
-                  <span class="tech-tag">Laravel</span>
-                  <span class="tech-tag">Angular</span>
-                  <span class="tech-tag">Ionic</span>
-                  <span class="tech-tag">MariaDB</span>
-                  <span class="tech-tag">Docker</span>
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Spring Boot</span>
+                <span class="tech-tag">APIs REST</span>
+                <span class="tech-tag">MariaDB</span>
+                <span class="tech-tag">OpenID Connect</span>
+                <span class="tech-tag">Docker</span>
                 </div>
               </div>
-            </div>
-
-            <div class="project-card">
+            </article>
+            <article class="project-card">
               <div class="project-image">
                 <img
-                  src="https://images.unsplash.com/photo-1554306274-f23873d9a26c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3ZWIlMjBkZXZlbG9wbWVudCUyMHByb2plY3R8ZW58MXx8fHwxNzU1NTgxOTUwfDA&ixlib=rb-4.1.0&q=80&w=1080"
+                  src="https://images.unsplash.com/photo-1554306274-f23873d9a26c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3ZWIlMjBkZXZlbG9wbWVudCUyMHByb2plY3R8ZW58MXx8fHwxNzU1NTgxOTUwfDA&ixlib=rb-4.1.0&q=80&w=768"
                   alt="Encartei"
                   class="project-img"
+                  loading="lazy"
+                  decoding="async"
+                  width="768"
+                  height="288"
                 />
                 <div class="project-overlay">
                   <a
@@ -737,61 +516,37 @@ public interface ProjectRepository
                       <polyline points="15,3 21,3 21,9" />
                       <line x1="10" y1="14" x2="21" y2="3" />
                     </svg>
-                    Live Demo
-                  </a>
-                  <a
-                    href="https://github.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn btn-sm btn-outline"
-                  >
-                    <svg
-                      class="icon-sm"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
-                      />
-                    </svg>
-                    Code
+                    Acessar aplicação
                   </a>
                 </div>
               </div>
               <div class="project-content">
                 <h3>Encartei</h3>
-                <p>
-                  Desenvolvimento e evolução de plataforma de Gestão de RH e
-                  Desempenho, com funcionalidades de PDI, Feedback, Metas,
-                  Matriz Nine Box, indicadores, dashboards e relatórios. •
-                  Backend desenvolvido com PHP/Laravel. • Frontend com Angular,
-                  TypeScript e Angular Material. • Desenvolvimento e integração
-                  de REST APIs. • Administração e consultas em MySQL. • Deploy
-                  em ambientes de homologação e produção. • Utilização de Git
-                  Flow, Jenkins, Docker e Linux. • Infraestrutura em
-                  DigitalOcean. • Monitoramento de métricas e apoio ao
-                  troubleshooting utilizando Grafana.
-                </p>
+                <p>Aplicação para encartes digitais e promoções, com comparação de preços e histórico de preços.</p>
                 <div class="project-tags">
-                  <span class="tech-tag">Laravel</span>
-                  <span class="tech-tag">Ionic</span>
-                  <span class="tech-tag">MySQL</span>
-                  <span class="tech-tag">Redis</span>
-                  <span class="tech-tag">Docker Compose</span>
+                <span class="tech-tag">Laravel</span>
+                <span class="tech-tag">Angular / Ionic</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Redis</span>
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">Caddy</span>
                 </div>
               </div>
-            </div>
-
-            <div class="project-card">
+            </article>
+            <article class="project-card">
               <div class="project-image">
                 <img
-                  src="https://images.unsplash.com/photo-1597740985671-2a8a3b80502e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxtb2JpbGUlMjBhcHAlMjBkZXNpZ258ZW58MXx8fHwxNzU1NTE2ODEzfDA&ixlib=rb-4.1.0&q=80&w=1080"
-                  alt="M&A Tech"
+                  src="https://images.unsplash.com/photo-1658297063569-162817482fb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxlY29tbWVyY2UlMjB3ZWJzaXRlfGVufDF8fHx8MTc1NTQ3ODMxNHww&ixlib=rb-4.1.0&q=80&w=768"
+                  alt="Member of Kingdom"
                   class="project-img"
+                  loading="lazy"
+                  decoding="async"
+                  width="768"
+                  height="288"
                 />
                 <div class="project-overlay">
                   <a
-                    href="https://meatech.com.br"
+                    href="https://memberkingdom.duckdns.org"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="btn btn-sm btn-primary"
@@ -807,49 +562,30 @@ public interface ProjectRepository
                       <polyline points="15,3 21,3 21,9" />
                       <line x1="10" y1="14" x2="21" y2="3" />
                     </svg>
-                    Live Demo
-                  </a>
-                  <a
-                    href="https://github.com/Elizeu-Medeiros/LaravelEncarte"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn btn-sm btn-outline"
-                  >
-                    <svg
-                      class="icon-sm"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
-                      />
-                    </svg>
-                    Code
+                    Acessar aplicação
                   </a>
                 </div>
               </div>
               <div class="project-content">
-                <h3>M&amp;A Tech</h3>
-                <p>
-                  Atuação em desenvolvimento de soluções web e sistemas
-                  corporativos para clientes, com foco em evolução, integração e
-                  sustentação.
-                </p>
+                <h3>Member Kingdom</h3>
+                <p>Sistema para a web e dispositivos móveis de gestão de membros, com integrações de mídia e pagamentos.</p>
                 <div class="project-tags">
-                  <span class="tech-tag">PHP</span>
-                  <span class="tech-tag">Java</span>
-                  <span class="tech-tag">Angular</span>
-                  <span class="tech-tag">APIs REST</span>
-                  <span class="tech-tag">MySQL</span>
-                  <span class="tech-tag">GCloud / Oracle Cloud</span>
+                <span class="tech-tag">Laravel</span>
+                <span class="tech-tag">Angular / Ionic</span>
+                <span class="tech-tag">MariaDB</span>
+                <span class="tech-tag">Redis</span>
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">Cloudinary</span>
+                <span class="tech-tag">Stripe</span>
+                <span class="tech-tag">Asaas</span>
                 </div>
               </div>
-            </div>
+            </article>
           </div>
 
           <div class="projects-cta">
             <a
-              href="https://github.com"
+              href="https://github.com/Elizeu-Medeiros"
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn-outline"
@@ -859,7 +595,7 @@ public interface ProjectRepository
                   d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
                 />
               </svg>
-              View All Projects on GitHub
+              Ver perfil no GitHub
             </a>
           </div>
         </div>
@@ -892,346 +628,81 @@ public interface ProjectRepository
               </div>
 
               <div class="experience-timeline">
-                <div class="experience-item">
+                <article class="experience-item">
                   <div class="experience-header">
-                    <h4>Analista de Sistemas e Desenvolvimento III</h4>
-                    <div class="experience-date">
-                      <svg
-                        class="date-icon"
-                        fill="currentColor"
-                        viewBox="0 0 24 24"
-                      >
-                        <rect
-                          x="3"
-                          y="4"
-                          width="18"
-                          height="18"
-                          rx="2"
-                          ry="2"
-                        />
-                        <line x1="16" y1="2" x2="16" y2="6" />
-                        <line x1="8" y1="2" x2="8" y2="6" />
-                        <line x1="3" y1="10" x2="21" y2="10" />
-                      </svg>
-                      11/2024 - Atual
-                    </div>
+                    <h4>Analista de Sistemas e Desenvolvimento III | Java + Angular | Projeto Banco do Brasil</h4>
+                    <time class="experience-date" datetime="2024-11">11/2024 – Atual</time>
                   </div>
-                  <div class="company-info">
-                    <svg
-                      class="location-icon"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
-                      />
-                      <circle cx="12" cy="10" r="3" />
-                    </svg>
-                    Experiência no Banco do Brasil · Coopersystem
-                  </div>
-                  <p class="job-description">
-                    Atuação em projetos do Banco do Brasil, participando da
-                    análise, desenvolvimento, evolução e sustentação de
-                    aplicações corporativas em ambiente financeiro de alta
-                    complexidade e missão crítica.
-                  </p>
-                  <div class="achievements">
-                    <h5>Destaques da atuação</h5>
-                    <ul>
-                      <li>Arquitetura e evolução de soluções Java</li>
-                      <li>Integração de APIs REST com Angular e Quarkus</li>
-                      <li>Desenvolvimento e integração de REST APIs.</li>
-                      <li>
-                        Participação em decisões técnicas e de arquitetura.
-                      </li>
-                      <li>
-                        Atuação com performance, escalabilidade, segurança e
-                        qualidade de software.
-                      </li>
-                      <li>Versionamento utilizando Git.</li>
-                      <li>
-                        Integração e entrega contínua utilizando Jenkins e
-                        CI/CD.
-                      </li>
-                      <li>
-                        Utilização de Docker e Kubernetes em ambientes
-                        containerizados.
-                      </li>
-                      <li>
-                        Trabalho em ambiente ágil utilizando Scrum e Kanban.
-                      </li>
-                    </ul>
-                  </div>
-                  <div class="experience-tags">
-                    <h5>Tecnologias:</h5>
-                    <br />
-                    <span class="exp-tag">Java</span>
-                    <span class="exp-tag">Quarkus</span>
-                    <span class="exp-tag">Angular</span>
-                    <span class="exp-tag">TypeScript</span>
-                    <span class="exp-tag">Docker</span>
-                    <span class="exp-tag">REST APIs</span>
-                    <span class="exp-tag">Git</span>
-                    <span class="exp-tag">Jenkins</span>
-                    <span class="exp-tag">Docker</span>
-                    <span class="exp-tag">Kubernetes</span>
-                    <span class="exp-tag">CI/CD</span>
-                    <span class="exp-tag">Scrum</span>
-                    <span class="exp-tag">Kanban</span>
-                  </div>
-                </div>
-
-                <div class="experience-item">
-                  <div class="experience-header">
-                    <h4>Desenvolvedor Full Stack Sênior</h4>
-                    <div class="experience-date">
-                      <svg
-                        class="date-icon"
-                        fill="currentColor"
-                        viewBox="0 0 24 24"
-                      >
-                        <rect
-                          x="3"
-                          y="4"
-                          width="18"
-                          height="18"
-                          rx="2"
-                          ry="2"
-                        />
-                        <line x1="16" y1="2" x2="16" y2="6" />
-                        <line x1="8" y1="2" x2="8" y2="6" />
-                        <line x1="3" y1="10" x2="21" y2="10" />
-                      </svg>
-                      05/2023 - 03/2025
-                    </div>
-                  </div>
-                  <div class="company-info">
-                    <svg
-                      class="location-icon"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
-                      />
-                      <circle cx="12" cy="10" r="3" />
-                    </svg>
-                    Yevo Tecnologia • Gestão de Desempenho
-                  </div>
-                  <p class="job-description">
-                    Desenvolvimento e evolução de plataforma de Gestão de RH e
-                    Desempenho, com funcionalidades de PDI, Feedback, Metas,
-                    Matriz Nine Box, indicadores, dashboards e relatórios.
-                  </p>
-                  <div class="achievements">
-                    <h5>Destaques da atuação</h5>
-                    <ul>
-                      <li>Backend desenvolvido com PHP/Laravel.</li>
-                      <li>
-                        Frontend com Angular, TypeScript e Angular Material.
-                      </li>
-                      <li>Desenvolvimento e integração de REST APIs.</li>
-                      <li>Administração e consultas em MySQL.</li>
-                      <li>Deploy em ambientes de homologação e produção.</li>
-                      <li>Utilização de Git Flow, Jenkins, Docker e Linux.</li>
-                      <li>Infraestrutura em DigitalOcean.</li>
-                      <li>
-                        Monitoramento de métricas e apoio ao troubleshooting
-                        utilizando Grafana.
-                      </li>
-                    </ul>
-                  </div>
-
-                  <div class="experience-tags">
-                    <h5>Tecnologias:</h5>
-                    <br />
-                    <span class="exp-tag">PHP</span>
-                    <span class="exp-tag">Laravel</span>
-                    <span class="exp-tag">Angular</span>
-                    <span class="exp-tag">MySQL</span>
-                    <span class="exp-tag">TypeScript</span>
-                    <span class="exp-tag">Angular Material</span>
-                    <span class="exp-tag">REST APIs</span>
-                    <span class="exp-tag">SQL</span>
-                    <span class="exp-tag">Git</span>
-                    <span class="exp-tag">Jenkins</span>
-                    <span class="exp-tag">Docker</span>
-                    <span class="exp-tag">Linux</span>
-                    <span class="exp-tag">Digital Ocean</span>
-                    <span class="exp-tag">Grafana</span>
-                  </div>
-                </div>
-
-                <div class="experience-item">
-                  <div class="experience-header">
-                    <h4>Desenvolvedor Full Stack</h4>
-                    <div class="experience-date">
-                      <svg
-                        class="date-icon"
-                        fill="currentColor"
-                        viewBox="0 0 24 24"
-                      >
-                        <rect
-                          x="3"
-                          y="4"
-                          width="18"
-                          height="18"
-                          rx="2"
-                          ry="2"
-                        />
-                        <line x1="16" y1="2" x2="16" y2="6" />
-                        <line x1="8" y1="2" x2="8" y2="6" />
-                        <line x1="3" y1="10" x2="21" y2="10" />
-                      </svg>
-                      08/2021 - 05/2023
-                    </div>
-                  </div>
-                  <div class="company-info">
-                    <svg
-                      class="location-icon"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
-                      />
-                      <circle cx="12" cy="10" r="3" />
-                    </svg>
-                    ITWS - IT Web Solutions • Sistemas corporativos
-                  </div>
-                  <p class="job-description">
-                    Desenvolvimento e sustentação de sistemas corporativos SAF e
-                    ERP nos domínios de manufatura, financeiro, materiais e
-                    e-commerce. Desenvolvimento web com PHP no backend e
-                    JavaScript, jQuery, HTML5 e CSS3 no frontend. Integrações
-                    REST, SOAP, JSON e XML, suporte técnico e manutenção
-                    evolutiva em equipes Scrum e XP.
-                  </p>
-                  <div class="experience-tags">
-                    <span class="exp-tag">PHP</span>
-                    <span class="exp-tag">JavaScript</span>
-                    <span class="exp-tag">jQuery</span>
-                    <span class="exp-tag">MySQL</span>
-                  </div>
-                </div>
+                  <p class="company-info">Coopersystem — Projeto Banco do Brasil</p>
+                  <p class="job-description">Atuação em squads de meios de pagamento, cartões e gestão de limites. As frentes incluíram Gestão de Limites, Adquirência Cielo, Visa PF, Visa PJ e Visa GOV.</p>
+                  <ul class="role-activities">
+                    <li>Desenvolvimento de serviços com Java 17 e Quarkus e de interfaces com Angular, TypeScript, RxJS e componentes independentes.</li>
+                    <li>Desenvolvimento e integração de APIs REST, análise de requisitos e implementação de regras de negócio do setor financeiro.</li>
+                    <li>Investigação de problemas, revisão de código e melhorias técnicas em um fluxo com Git, Jenkins, Docker, Kubernetes e CI/CD.</li>
+                  </ul>
+                </article>
 
                 <article class="experience-item">
                   <div class="experience-header">
-                    <h4>Analista de Desenvolvimento | Full Stack</h4>
-                    <time class="experience-date" datetime="2021-04"
-                      >04/2021 - 09/2021</time
-                    >
+                    <h4>Desenvolvedor Sênior de Interfaces e Serviços</h4>
+                    <time class="experience-date" datetime="2023-05">05/2023 – 03/2025</time>
+                  </div>
+                  <p class="company-info">Yevo Tecnologia</p>
+                  <p class="job-description">Evolução de uma plataforma de RH e gestão de desempenho, com funcionalidades de PDI, feedback, metas e indicadores. Desenvolvimento com PHP/Laravel, Angular, APIs REST e MySQL.</p>
+                </article>
+
+                <article class="experience-item">
+                  <div class="experience-header">
+                    <h4>Desenvolvedor de Interfaces e Serviços</h4>
+                    <time class="experience-date" datetime="2021-08">08/2021 – 05/2023</time>
+                  </div>
+                  <p class="company-info">ITWS — IT Web Solutions</p>
+                  <p class="job-description">Desenvolvimento e manutenção de sistemas corporativos, integrações e consultas a bancos de dados relacionais.</p>
+                </article>
+
+                <article class="experience-item">
+                  <div class="experience-header">
+                    <h4>Analista de Desenvolvimento de Interfaces e Serviços</h4>
+                    <time class="experience-date" datetime="2021-04">04/2021 – 09/2021</time>
                   </div>
                   <p class="company-info">ABC TECH USA</p>
-                  <p class="job-description">
-                    Análise, desenvolvimento e manutenção de sistemas legados em
-                    Scriptcase. Atuação em manutenção evolutiva, troubleshooting
-                    e identificação de oportunidades de modernização,
-                    arquitetura e performance.
-                  </p>
-                  <div class="experience-tags">
-                    <span class="exp-tag">PHP</span>
-                    <span class="exp-tag">Scriptcase</span>
-                    <span class="exp-tag">MySQL</span>
-                    <span class="exp-tag">JavaScript</span>
-                    <span class="exp-tag">JSON/XML</span>
-                  </div>
+                  <p class="job-description">Evolução de sistemas legados em Scriptcase e investigação de problemas em produção.</p>
                 </article>
 
                 <article class="experience-item">
                   <div class="experience-header">
-                    <h4>Desenvolvedor Full Stack</h4>
-                    <time class="experience-date" datetime="2020-03"
-                      >03/2020 - 05/2021</time
-                    >
+                    <h4>Desenvolvedor de Interfaces e Serviços</h4>
+                    <time class="experience-date" datetime="2020-03">03/2020 – 05/2021</time>
                   </div>
-                  <p class="company-info">DEV DOO | CEMIG · Freelance</p>
-                  <p class="job-description">
-                    Desenvolvimento de aplicações web, relatórios, layouts e
-                    funcionalidades com PHP e CodeIgniter no backend, além de
-                    JavaScript, jQuery, Ajax, MySQL, HTML5, CSS3 e Bootstrap.
-                  </p>
-                  <div class="experience-tags">
-                    <span class="exp-tag">PHP</span>
-                    <span class="exp-tag">CodeIgniter</span>
-                    <span class="exp-tag">MySQL</span>
-                    <span class="exp-tag">Ajax</span>
-                    <span class="exp-tag">Bootstrap</span>
-                  </div>
+                  <p class="company-info">DEV DOO | CEMIG · Autônomo</p>
+                  <p class="job-description">Desenvolvimento web e de relatórios com PHP e CodeIgniter.</p>
                 </article>
 
                 <article class="experience-item">
                   <div class="experience-header">
-                    <h4>Desenvolvedor Full Stack</h4>
-                    <time class="experience-date" datetime="2020-09"
-                      >09/2020 - 03/2021</time
-                    >
+                    <h4>Desenvolvedor de Interfaces e Serviços</h4>
+                    <time class="experience-date" datetime="2020-09">09/2020 – 03/2021</time>
                   </div>
-                  <p class="company-info">DEV DOO | PSIPRO · Freelance</p>
-                  <p class="job-description">
-                    Desenvolvimento full stack de site e dashboard com PHP e
-                    CodeIgniter, incluindo integrações REST com PagSeguro e
-                    BigBlueButton. Atuação em backend e frontend com JavaScript,
-                    jQuery, Ajax, MySQL, HTML5, CSS3 e Bootstrap.
-                  </p>
-                  <div class="experience-tags">
-                    <span class="exp-tag">PHP</span>
-                    <span class="exp-tag">CodeIgniter</span>
-                    <span class="exp-tag">PagSeguro</span>
-                    <span class="exp-tag">BigBlueButton</span>
-                  </div>
+                  <p class="company-info">DEV DOO | PSIPRO · Autônomo</p>
+                  <p class="job-description">Desenvolvimento de site e dashboard com PHP e integrações REST.</p>
                 </article>
 
                 <article class="experience-item">
                   <div class="experience-header">
-                    <h4>Desenvolvedor Full Stack · Autônomo</h4>
-                    <time class="experience-date" datetime="2014-08"
-                      >08/2014 - 03/2020</time
-                    >
+                    <h4>Desenvolvedor de Interfaces e Serviços · Autônomo</h4>
+                    <time class="experience-date" datetime="2014-08">08/2014 – 03/2020</time>
                   </div>
                   <p class="company-info">M&amp;A DEV</p>
-                  <p class="job-description">
-                    Desenvolvimento de sites, sistemas de gestão, e-commerce,
-                    dashboards, soluções de RH e Gestão de Desempenho, SAF e
-                    ERP. Backend com Java, Spring Boot, JAX-RS, PHP/Laravel e
-                    CodeIgniter; frontend com Angular e JavaScript; APIs REST.
-                    Experiência com JUnit, Mockito, Swagger, Sonar, Docker, AWS
-                    e CI/CD com Jenkins e Bamboo.
-                  </p>
-                  <div class="experience-tags">
-                    <span class="exp-tag">Java</span>
-                    <span class="exp-tag">Spring Boot</span>
-                    <span class="exp-tag">Laravel</span>
-                    <span class="exp-tag">Angular</span>
-                    <span class="exp-tag">AWS</span>
-                    <span class="exp-tag">Jenkins</span>
-                  </div>
+                  <p class="job-description">Desenvolvimento de sistemas de gestão, e-commerce e soluções de RH e gestão de desempenho.</p>
                 </article>
 
                 <article class="experience-item">
                   <div class="experience-header">
                     <h4>Analista Desenvolvedor</h4>
-                    <time class="experience-date" datetime="2012-06"
-                      >06/2012 - 08/2014</time
-                    >
+                    <time class="experience-date" datetime="2012-06">06/2012 – 08/2014</time>
                   </div>
                   <p class="company-info">Faculdade Internacional Signorelli</p>
-                  <p class="job-description">
-                    Análise, desenvolvimento e manutenção de sistemas web e
-                    desktop: plataforma de ensino a distância em PHP, sistemas
-                    Delphi Prisma-FIJ, FISIG e CISIG e intranet com Helpdesk.
-                    Administração de servidor dedicado, suporte ao Marketing,
-                    backups e restauração de bases entre homologação e produção,
-                    além de relatórios e consultas operacionais.
-                  </p>
-                  <div class="experience-tags">
-                    <span class="exp-tag">PHP</span>
-                    <span class="exp-tag">Delphi</span>
-                    <span class="exp-tag">jQuery</span>
-                    <span class="exp-tag">MySQL</span>
-                    <span class="exp-tag">Linux</span>
-                    <span class="exp-tag">REST</span>
-                  </div>
+                  <p class="job-description">Desenvolvimento e manutenção de sistemas web e desktop, incluindo plataforma de ensino e intranet.</p>
                 </article>
               </div>
             </div>
@@ -1278,7 +749,7 @@ public interface ProjectRepository
                 </div>
 
                 <div class="education-item">
-                  <h4>Pós-graduação em Cloud Computing</h4>
+                  <h4>Pós-graduação em Computação em Nuvem</h4>
                   <div class="education-details">
                     <span>Faculdades Unopar</span>
                     <span class="education-date">
@@ -1316,12 +787,11 @@ public interface ProjectRepository
                   <h4>Formação complementar</h4>
                   <ul class="education-achievements">
                     <li>AWS Discovery Day (2023)</li>
-                    <li>Microsoft Azure Fundamentals AZ-900 (2023)</li>
+                    <li>Treinamento / Preparação Microsoft Azure Fundamentals (AZ-900) — 2023</li>
                     <li>CC50: Introdução à Ciência da Computação (2023)</li>
                     <li>Docker na DigitalOcean com Segurança (2022)</li>
                     <li>
-                      Em preparação: Oracle Certified Professional Java SE 21
-                      Developer (1Z0-830)
+                      Em preparação para Oracle Java SE 21 Developer Professional (1Z0-830)
                     </li>
                   </ul>
                   <p>
@@ -1342,8 +812,7 @@ public interface ProjectRepository
           <div class="section-header">
             <h2>Entre em contato</h2>
             <p>
-              Disponível para oportunidades como desenvolvedor full stack
-              sênior, projetos remotos ou contratos PJ.
+              Disponível para oportunidades como desenvolvedor sênior Java + Angular e desenvolvedor Java sênior, com atuação em interfaces e serviços, especialmente em bancos, fintechs, meios de pagamento e sistemas financeiros.
             </p>
           </div>
 
@@ -1369,7 +838,7 @@ public interface ProjectRepository
                     />
                   </div>
                   <div class="form-group">
-                    <label for="email">Email</label>
+                    <label for="email">E-mail</label>
                     <input
                       type="email"
                       id="email"
@@ -1411,8 +880,7 @@ public interface ProjectRepository
             <div class="contact-info">
               <div class="contact-info-card">
                 <div class="contact-info-header">
-                  <h3>Contact Information</h3>
-                  <p>Feel free to reach out through any of these channels.</p>
+                  <h3>Informações de contato</h3>
                 </div>
                 <div class="contact-methods">
                   <div class="contact-method">
@@ -1427,7 +895,7 @@ public interface ProjectRepository
                       <polyline points="22,6 12,13 2,6" />
                     </svg>
                     <div>
-                      <p class="contact-label">Email</p>
+                      <p class="contact-label">E-mail</p>
                       <a href="mailto:elizeumedeiros@gmail.com"
                         >elizeumedeiros@gmail.com</a
                       >
@@ -1445,7 +913,9 @@ public interface ProjectRepository
                     </svg>
                     <div>
                       <p class="contact-label">Telefone</p>
-                      <a id="contact-whatsapp" href="https://wa.me/5521981317763"
+                      <a
+                        id="contact-whatsapp"
+                        href="https://wa.me/5521981317763"
                         >+55 (21) 98131-7763</a
                       >
                     </div>
@@ -1471,7 +941,7 @@ public interface ProjectRepository
 
               <div class="social-card">
                 <div class="social-header">
-                  <h3>Follow Me</h3>
+                  <h3>Perfis profissionais</h3>
                   <p>
                     Connect with me on social media and stay updated with my
                     latest work.
@@ -1479,7 +949,7 @@ public interface ProjectRepository
                 </div>
                 <div class="social-buttons">
                   <a
-                    href="https://github.com"
+                    href="https://github.com/Elizeu-Medeiros"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="GitHub"
@@ -1492,7 +962,7 @@ public interface ProjectRepository
                     </svg>
                   </a>
                   <a
-                    href="https://linkedin.com"
+                    href="https://www.linkedin.com/in/elizeu-medeiros-b2a0b348"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="LinkedIn"
@@ -1522,11 +992,10 @@ public interface ProjectRepository
 
               <div class="cta-card">
                 <div class="cta-header">
-                  <h3>Vamos trabalhar juntos</h3>
+                  <h3>PHP e Laravel</h3>
                 </div>
                 <p>
-                  Atendo oportunidades remotas, PJ e híbridas em desenvolvimento
-                  full stack, integrações, cloud e arquitetura de software.
+                  Também avalio oportunidades sênior em PHP e Laravel compatíveis com minha experiência.
                 </p>
                 <a href="https://wa.me/5521981317763" class="btn btn-primary">
                   <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
@@ -1551,8 +1020,7 @@ public interface ProjectRepository
           <div class="footer-brand">
             <h3>Elizeu Medeiros</h3>
             <p>
-              Desenvolvedor Full Stack Sênior disponível para projetos,
-              contratos PJ e oportunidades remotas ou híbridas.
+              Desenvolvedor Sênior Java + Angular com atuação em sistemas financeiros.
             </p>
             <div class="footer-social">
               <a
@@ -1583,7 +1051,7 @@ public interface ProjectRepository
               </a>
               <a
                 href="mailto:elizeumedeiros@gmail.com"
-                aria-label="Email"
+                aria-label="E-mail"
                 class="social-btn"
               >
                 <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
@@ -1606,7 +1074,7 @@ public interface ProjectRepository
               </li>
               <li>
                 <button type="button" onclick="scrollToSection('skills')">
-                  Skills
+                  Competências
                 </button>
               </li>
               <li>
@@ -1650,7 +1118,7 @@ public interface ProjectRepository
               direitos reservados.
             </p>
             <p class="footer-love">
-              Made with <span class="heart">❤️</span> and lots of coffee
+              Feito com <span class="heart">❤️</span> e muito café
             </p>
           </div>
         </div>
@@ -1699,6 +1167,10 @@ public interface ProjectRepository
       // Mobile menu toggle
       function toggleMobileMenu() {
         mobileMenuOpen = !mobileMenuOpen;
+        document.querySelector(".mobile-menu-toggle").setAttribute(
+          "aria-expanded",
+          String(mobileMenuOpen),
+        );
         const mobileNav = document.querySelector(".mobile-nav");
         const menuIcon = document.querySelector(".menu-icon");
         const closeIcon = document.querySelector(".close-icon");
@@ -1714,11 +1186,10 @@ public interface ProjectRepository
         }
       }
 
-      // Smooth scrolling function
       function scrollToSection(sectionId) {
         const element = document.getElementById(sectionId);
         if (element) {
-          element.scrollIntoView({ behavior: "smooth" });
+          element.scrollIntoView();
         }
 
         // Close mobile menu if open
