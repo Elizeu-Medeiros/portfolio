@@ -1,4 +1,4 @@
-var CACHE_VERSION = "portfolio-static-v15";
+var CACHE_VERSION = "portfolio-static-v16";
 var STATIC_CACHE = CACHE_VERSION + "-assets";
 var STATIC_ASSET_PATTERN =
   /\.(?:css|js|png|jpg|jpeg|gif|svg|webp|ico|woff2?|ttf|otf|eot|pdf)$/i;
@@ -7,6 +7,7 @@ var PRECACHE_URLS = [
   "./",
   "index.html",
   "css/portfolio65.css",
+  "images/fotos/bracos-cruzados.webp",
   "file/Curriculo_Elizeu_Medeiros.pdf",
   "css/open-iconic-bootstrap.min.css",
   "css/animate.css",
