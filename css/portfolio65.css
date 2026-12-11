@@ -133,6 +133,7 @@ p {
 }
 
 .logo {
+  text-decoration: none;
   cursor: pointer;
   transition: opacity 0.2s;
   padding: 0;
@@ -165,9 +166,8 @@ p {
   }
 }
 
-.desktop-nav button {
-  background: none;
-  border: none;
+.desktop-nav a {
+  text-decoration: none;
   color: var(--foreground);
   cursor: pointer;
   transition: color 0.2s;
@@ -175,7 +175,7 @@ p {
   font-weight: var(--font-weight-normal);
 }
 
-.desktop-nav button:hover {
+.desktop-nav a:hover {
   color: var(--primary);
 }
 
@@ -240,9 +240,8 @@ p {
   gap: 0.5rem;
 }
 
-.mobile-nav-content button {
-  background: none;
-  border: none;
+.mobile-nav-content a {
+  text-decoration: none;
   padding: 0.5rem 0;
   text-align: left;
   color: var(--foreground);
@@ -251,7 +250,7 @@ p {
   font-size: 1rem;
 }
 
-.mobile-nav-content button:hover {
+.mobile-nav-content a:hover {
   color: var(--primary);
 }
 
@@ -590,6 +589,7 @@ main > section > .container {
 }
 
 .scroll-btn {
+  text-decoration: none;
   width: 2.5rem;
   height: 2.5rem;
   display: flex;
@@ -1367,16 +1367,15 @@ main > section > .container {
   gap: 0.5rem;
 }
 
-.footer-links button {
-  background: none;
-  border: none;
+.footer-links a {
+  text-decoration: none;
   color: var(--muted-foreground);
   text-align: left;
   cursor: pointer;
   transition: color 0.2s;
 }
 
-.footer-links button:hover {
+.footer-links a:hover {
   color: var(--primary);
 }
 

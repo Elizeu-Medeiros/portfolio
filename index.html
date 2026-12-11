@@ -8,43 +8,47 @@
       name="description"
       content="Senior Full Stack Developer com mais de 14 anos de experiência em desenvolvimento de software. Java, Spring Boot, Quarkus, Angular, REST APIs e experiência em projetos do Banco do Brasil e setor financeiro."
     />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://elizeu-medeiros.github.io/portfolio/" />
-    <link rel="stylesheet" href="css/portfolio65.css?v=21" />
+    <link rel="stylesheet" href="css/portfolio65.css?v=22" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://elizeu-medeiros.github.io/portfolio/",
+        "inLanguage": "pt-BR",
+        "mainEntity": {
+          "@type": "Person",
+          "@id": "https://elizeu-medeiros.github.io/portfolio/#elizeu-medeiros",
+          "name": "Elizeu Medeiros",
+          "jobTitle": "Senior Full Stack Java + Angular",
+          "url": "https://elizeu-medeiros.github.io/portfolio/",
+          "image": "https://elizeu-medeiros.github.io/portfolio/images/fotos/bracos-cruzados.webp",
+          "sameAs": [
+            "https://github.com/Elizeu-Medeiros",
+            "https://www.linkedin.com/in/elizeu-medeiros-b2a0b348"
+          ]
+        }
+      }
+    </script>
   </head>
   <body>
     <!-- Header -->
     <header class="header">
       <div class="container">
         <div class="header-content">
-          <button
-            type="button"
-            class="logo"
-            onclick="scrollToSection('hero')"
-            aria-label="Ir para o início"
-          >
+          <a class="logo" href="#hero" aria-label="Ir para o início">
             <span class="logo-name">Elizeu Medeiros</span>
-          </button>
+          </a>
 
           <!-- Desktop Navigation -->
           <nav class="desktop-nav" aria-label="Navegação principal">
-            <button type="button" onclick="scrollToSection('banking')">
-              Setor financeiro
-            </button>
-            <button type="button" onclick="scrollToSection('about')">
-              Sobre
-            </button>
-            <button type="button" onclick="scrollToSection('skills')">
-              Competências
-            </button>
-            <button type="button" onclick="scrollToSection('projects')">
-              Projetos
-            </button>
-            <button type="button" onclick="scrollToSection('experience')">
-              Experiência
-            </button>
-            <button type="button" onclick="scrollToSection('contact')">
-              Contato
-            </button>
+            <a href="#banking"> Setor financeiro </a>
+            <a href="#about"> Sobre </a>
+            <a href="#skills"> Competências </a>
+            <a href="#projects"> Projetos </a>
+            <a href="#experience"> Experiência </a>
+            <a href="#contact"> Contato </a>
           </nav>
 
           <div class="header-actions">
@@ -135,24 +139,12 @@
             class="mobile-nav-content"
             aria-label="Navegação para dispositivos móveis"
           >
-            <button type="button" onclick="scrollToSection('banking')">
-              Setor financeiro
-            </button>
-            <button type="button" onclick="scrollToSection('about')">
-              Sobre
-            </button>
-            <button type="button" onclick="scrollToSection('skills')">
-              Competências
-            </button>
-            <button type="button" onclick="scrollToSection('projects')">
-              Projetos
-            </button>
-            <button type="button" onclick="scrollToSection('experience')">
-              Experiência
-            </button>
-            <button type="button" onclick="scrollToSection('contact')">
-              Contato
-            </button>
+            <a href="#banking"> Setor financeiro </a>
+            <a href="#about"> Sobre </a>
+            <a href="#skills"> Competências </a>
+            <a href="#projects"> Projetos </a>
+            <a href="#experience"> Experiência </a>
+            <a href="#contact"> Contato </a>
           </nav>
         </div>
       </div>
@@ -258,13 +250,15 @@ public interface ProjectRepository
                 <p class="greeting">Elizeu Medeiros</p>
                 <h1 class="name" lang="en">Senior Full Stack Java + Angular</h1>
                 <p class="title">
-                  <span lang="en">Software Engineer</span> com mais de 14 anos de experiência e
-                  atuação recente em sistemas corporativos do setor financeiro.
+                  <span lang="en">Software Engineer</span> com mais de 14 anos
+                  de experiência e atuação recente em sistemas corporativos do
+                  setor financeiro.
                 </p>
                 <p class="description">
-                  Pela Coopersystem, atuei em projetos do <strong>Banco do Brasil</strong>
-                  com Java 17, Quarkus, Angular, TypeScript e APIs REST.
-                  Também tenho experiência com Spring Boot, Docker, Kubernetes e CI/CD.
+                  Pela Coopersystem, atuei em projetos do
+                  <strong>Banco do Brasil</strong>
+                  com Java 17, Quarkus, Angular, TypeScript e APIs REST. Também
+                  tenho experiência com Spring Boot, Docker, Kubernetes e CI/CD.
                 </p>
                 <p class="hero-stack">
                   Java 17 • Spring Boot • Quarkus • Angular • APIs REST •
@@ -283,7 +277,7 @@ public interface ProjectRepository
                 <a href="#contact" class="btn btn-outline">Entrar em contato</a>
                 <a
                   class="btn btn-cv"
-                  href="file/Curriculo_Elizeu_Medeiros.pdf"
+                  href="file/Curriculo_Elizeu_Medeiros_Java_Angular_Banking_2026.pdf"
                   download="Curriculo-Elizeu-Medeiros.pdf"
                 >
                   <svg
@@ -364,17 +358,16 @@ public interface ProjectRepository
           </div>
 
           <div class="scroll-indicator">
-            <button
-              type="button"
+            <a
               class="scroll-btn"
-              onclick="scrollToSection('banking')"
+              href="#banking"
               aria-label="Ver experiência no Banco do Brasil"
             >
               <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
                 <line x1="12" y1="5" x2="12" y2="19"></line>
                 <polyline points="19,12 12,19 5,12"></polyline>
               </svg>
-            </button>
+            </a>
           </div>
         </div>
       </section>
@@ -394,8 +387,9 @@ public interface ProjectRepository
                 Experiência em destaque — Banco do Brasil
               </h2>
               <p>
-                Atuação pela Coopersystem em projetos do Banco do Brasil,
-                em equipes de gestão de limites, adquirência, cartões e meios de pagamento.
+                Atuação pela Coopersystem em projetos do Banco do Brasil, em
+                equipes de gestão de limites, adquirência, cartões e meios de
+                pagamento.
               </p>
             </div>
             <div class="banking-grid">
@@ -421,7 +415,8 @@ public interface ProjectRepository
                   Durante uma atuação temporária no squad, contribuí para
                   acelerar entregas que estavam atrasadas. Analisei demandas,
                   desenvolvi funcionalidades, investiguei problemas e ajudei a
-                  resolver impedimentos técnicos para apoiar as entregas da equipe.
+                  resolver impedimentos técnicos para apoiar as entregas da
+                  equipe.
                 </p>
               </article>
               <article class="banking-card">
@@ -474,9 +469,8 @@ public interface ProjectRepository
               Minha atuação combina desenvolvimento de serviços e interfaces,
               integração de sistemas, análise de requisitos e regras de negócio,
               investigação de problemas e participação em discussões técnicas e
-              de arquitetura. Meu foco é Java +
-              Angular para bancos, fintechs, meios de pagamento e sistemas
-              financeiros.
+              de arquitetura. Meu foco é Java + Angular para bancos, fintechs,
+              meios de pagamento e sistemas financeiros.
             </p>
             <p>
               Também tenho sólida experiência em PHP e Laravel e conhecimentos
@@ -527,7 +521,10 @@ public interface ProjectRepository
                 <span class="tech-tag">MariaDB</span>
                 <span class="tech-tag">Arquitetura de software</span>
               </div>
-              <p class="skill-study">Em aprofundamento: microsserviços, Kafka e arquitetura orientada a eventos.</p>
+              <p class="skill-study">
+                Em aprofundamento: microsserviços, Kafka e arquitetura orientada
+                a eventos.
+              </p>
             </article>
             <article class="skill-card">
               <h3>DevOps e infraestrutura</h3>
@@ -613,7 +610,7 @@ public interface ProjectRepository
                       <polyline points="15,3 21,3 21,9" />
                       <line x1="10" y1="14" x2="21" y2="3" />
                     </svg>
-                    Acessar aplicação
+                    Acessar Encartei
                   </a>
                 </div>
               </div>
@@ -662,7 +659,7 @@ public interface ProjectRepository
                       <polyline points="15,3 21,3 21,9" />
                       <line x1="10" y1="14" x2="21" y2="3" />
                     </svg>
-                    Acessar aplicação
+                    Acessar Member of Kingdom
                   </a>
                 </div>
               </div>
@@ -733,9 +730,7 @@ public interface ProjectRepository
               <div class="experience-timeline">
                 <article class="experience-item">
                   <div class="experience-header">
-                    <h4>
-                      Analista de Sistemas e Desenvolvimento III
-                    </h4>
+                    <h4>Analista de Sistemas e Desenvolvimento III</h4>
                     <span class="experience-date">
                       <time datetime="2024-11">11/2024</time> –
                       <time datetime="2026-10">10/2026</time>
@@ -778,9 +773,9 @@ public interface ProjectRepository
                   <p class="company-info">Yevo Tecnologia</p>
                   <p class="job-description">
                     Evolução de uma plataforma de RH e gestão de desempenho, com
-                    PDI, feedback, metas, matriz Nine Box, indicadores e painéis.
-                    Desenvolvi serviços com PHP e Laravel e interfaces com Angular
-                    e TypeScript, integrados via APIs REST e MySQL.
+                    PDI, feedback, metas, matriz Nine Box, indicadores e
+                    painéis. Desenvolvi serviços com PHP e Laravel e interfaces
+                    com Angular e TypeScript, integrados via APIs REST e MySQL.
                   </p>
                   <p class="job-description">
                     Entregas com Docker e Jenkins em infraestrutura DigitalOcean
@@ -963,13 +958,12 @@ public interface ProjectRepository
                   <ul class="education-achievements">
                     <li>AWS Discovery Day (2023)</li>
                     <li>
-                      Treinamento Microsoft Azure Fundamentals (AZ-900) — Ka Solution
+                      Treinamento Microsoft Azure Fundamentals (AZ-900) — Ka
+                      Solution
                     </li>
                     <li>CC50: Introdução à Ciência da Computação (2023)</li>
                     <li>Docker na DigitalOcean com Segurança (2022)</li>
-                    <li>
-                      Em preparação para Oracle Java SE 21 OCP — 1Z0-830
-                    </li>
+                    <li>Em preparação para Oracle Java SE 21 OCP — 1Z0-830</li>
                   </ul>
                   <p>
                     <strong>Idiomas:</strong> inglês técnico para leitura de
@@ -989,10 +983,10 @@ public interface ProjectRepository
           <div class="section-header">
             <h2>Entre em contato</h2>
             <p>
-              Disponível para oportunidades como desenvolvedor sênior Java + Angular,
-              desenvolvedor Java sênior, desenvolvedor Java de ponta a ponta
-              e engenheiro de software sênior, especialmente em bancos, fintechs,
-              meios de pagamento e sistemas financeiros.
+              Disponível para oportunidades como desenvolvedor sênior Java +
+              Angular, desenvolvedor Java sênior, desenvolvedor Java de ponta a
+              ponta e engenheiro de software sênior, especialmente em bancos,
+              fintechs, meios de pagamento e sistemas financeiros.
             </p>
           </div>
 
@@ -1123,8 +1117,8 @@ public interface ProjectRepository
                 <div class="social-header">
                   <h3>Perfis profissionais</h3>
                   <p>
-                    Connect with me on social media and stay updated with my
-                    latest work.
+                    Siga-me nas redes sociais e acompanhe meus projetos mais
+                    recentes.
                   </p>
                 </div>
                 <div class="social-buttons">
@@ -1201,9 +1195,9 @@ public interface ProjectRepository
           <div class="footer-brand">
             <h3>Elizeu Medeiros</h3>
             <p>
-              Desenvolvedor sênior especializado em Java + Angular,
-              com experiência em sistemas financeiros, APIs, arquitetura
-              e aplicações corporativas.
+              Desenvolvedor sênior especializado em Java + Angular, com
+              experiência em sistemas financeiros, APIs, arquitetura e
+              aplicações corporativas.
             </p>
             <div class="footer-social">
               <a
@@ -1251,29 +1245,19 @@ public interface ProjectRepository
             <h4>Links rápidos</h4>
             <ul>
               <li>
-                <button type="button" onclick="scrollToSection('about')">
-                  Sobre
-                </button>
+                <a href="#about"> Sobre </a>
               </li>
               <li>
-                <button type="button" onclick="scrollToSection('skills')">
-                  Competências
-                </button>
+                <a href="#skills"> Competências </a>
               </li>
               <li>
-                <button type="button" onclick="scrollToSection('projects')">
-                  Projetos
-                </button>
+                <a href="#projects"> Projetos </a>
               </li>
               <li>
-                <button type="button" onclick="scrollToSection('experience')">
-                  Experiência
-                </button>
+                <a href="#experience"> Experiência </a>
               </li>
               <li>
-                <button type="button" onclick="scrollToSection('contact')">
-                  Contato
-                </button>
+                <a href="#contact"> Contato </a>
               </li>
             </ul>
           </div>
@@ -1368,17 +1352,13 @@ public interface ProjectRepository
         }
       }
 
-      function scrollToSection(sectionId) {
-        const element = document.getElementById(sectionId);
-        if (element) {
-          element.scrollIntoView();
-        }
-
-        // Close mobile menu if open
-        if (mobileMenuOpen) {
-          toggleMobileMenu();
-        }
-      }
+      document
+        .getElementById("mobile-navigation")
+        .addEventListener("click", (event) => {
+          if (mobileMenuOpen && event.target.closest("a")) {
+            toggleMobileMenu();
+          }
+        });
 
       // Contact form handler
       function handleFormSubmit(event) {
